@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+Note: For now this app only provides a GUI that connects to a specific IMU sensor from MetaMotion. This sensor was provided by the professor supervising the capstone project and it is not available with me currently. Therefore this app is simply a demonstration of how a BLE sensor API was integrated into a react app.
 # IMU_data_collection_capstone
 =======
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
@@ -33,16 +33,6 @@ npm run android
 
 # OR using Yarn
 yarn android
-```
-
-### For iOS
-
-```bash
-# using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
 ```
 
 If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
